@@ -1,0 +1,6 @@
+numpy
+torch>=2.2
+pettingzoo==1.26.1
+rlcard==1.2.0
+matplotlib
+tqdm
